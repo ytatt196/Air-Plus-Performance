@@ -221,6 +221,27 @@
       "status": "available",
       "id": "perodua-axia-silver-1-0",
       "year": 2018
+    },
+    {
+      "photos": [
+        "cars/lexus-gs350-purple/photos/apms_20261130_150915_2.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261202_095706_5.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261130_150915_5.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261130_150915_4.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261202_095706_3.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261130_150915_3.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261202_095706_2.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261130_150915_1.jpg",
+        "cars/lexus-gs350-purple/photos/apms_20261202_095706_4.jpg"
+      ],
+      "color": "Purple",
+      "transmission": "Automatic",
+      "brand": "Lexus",
+      "price": 32800,
+      "model": "GS350 ",
+      "status": "available",
+      "id": "lexus-gs350-purple",
+      "year": 2005
     }
   ]
 }
