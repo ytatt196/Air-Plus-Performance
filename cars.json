@@ -200,6 +200,27 @@
         "cars/proton-wiri-1-5a/photos/proton-wira-interior-front.jpeg",
         "cars/proton-wiri-1-5a/photos/proton-wira-interior-back.jpeg"
       ]
+    },
+    {
+      "photos": [
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_8.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_9.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_4.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_2.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_7.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_6.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_5.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_3.jpg",
+        "cars/perodua-axia-silver-1-0/photos/apms_20261202_083635_1.jpg"
+      ],
+      "color": "Silver",
+      "transmission": "Manual",
+      "brand": "Perodua",
+      "price": 21800,
+      "model": "Axia 1.0 Manual",
+      "status": "available",
+      "id": "perodua-axia-silver-1-0",
+      "year": 2018
     }
   ]
 }
